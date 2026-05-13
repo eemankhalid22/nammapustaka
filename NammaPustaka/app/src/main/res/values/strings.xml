@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NammaPustaka</string>
+    <string name="action_search">Search Books</string>
+    <string name="action_scanner">QR Scanner</string>
+    <string name="title_home">Library</string>
+    <string name="title_add_book">Add Book</string>
+    <string name="title_book_detail">Book Details</string>
+    <string name="title_qr_scanner">QR Scanner</string>
+    <string name="btn_generate_kannada">🌟 Generate Kannada Summary</string>
+    <string name="btn_save_book">💾 Save Book to Library</string>
+    <string name="hint_book_title">Book Title *</string>
+    <string name="hint_author">Author Name *</string>
+    <string name="hint_summary">Book Summary *</string>
+    <string name="empty_state">No books found. Tap + to add a book.</string>
+    <string name="overdue_banner">⚠️ Overdue Books: Panchatantra Stories is 5 days overdue!</string>
+    <string name="scan_instruction">Point camera at a book QR code</string>
+    <string name="book_issued_toast">Book Issued Successfully</string>
+</resources>

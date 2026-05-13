@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand Colors -->
+    <color name="brown_toolbar">#6D3B2E</color>
+    <color name="brown_dark">#4A2518</color>
+    <color name="brown_medium">#8B5E3C</color>
+    <color name="brown_light">#C49A6C</color>
+
+    <!-- Background Colors -->
+    <color name="cream_background">#FDF6EC</color>
+    <color name="cream_light">#FFF8F0</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Status Colors -->
+    <color name="overdue_red">#C62828</color>
+    <color name="success_green">#2E7D32</color>
+
+    <!-- Kannada Card -->
+    <color name="kannada_card_bg">#FFF3E0</color>
+
+    <!-- Primary / Accent (used by Material theme) -->
+    <color name="colorPrimary">#6D3B2E</color>
+    <color name="colorPrimaryDark">#4A2518</color>
+    <color name="colorAccent">#C49A6C</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorSecondary">#8B5E3C</color>
+    <color name="colorOnSecondary">#FFFFFF</color>
+    <color name="colorBackground">#FDF6EC</color>
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="colorOnBackground">#4A2518</color>
+    <color name="colorOnSurface">#4A2518</color>
+    <color name="colorError">#C62828</color>
+    <color name="colorOnError">#FFFFFF</color>
+</resources>
